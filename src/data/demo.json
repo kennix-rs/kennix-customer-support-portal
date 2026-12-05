@@ -558,8 +558,8 @@
    "location": "Sector 33, Chandigarh",
    "onboardedAt": "2026-09-25T06:30:00.000Z",
    "welcomeCallAt": "2026-09-26T06:30:00.000Z",
-   "stage": "Design approval",
-   "progress": 5,
+   "stage": "Structural & MEP design",
+   "progress": 6,
    "architect": "Farhan Siddiqui",
    "projectManager": "",
    "contractor": "",
@@ -3846,8 +3846,8 @@
     "email": "farhan.siddiqui@kennix.in",
     "phone": ""
    },
-   "progress": 5,
-   "currentStage": "Design approval",
+   "progress": 6,
+   "currentStage": "Structural & MEP design",
    "stageStatus": "",
    "journey": [
     {
@@ -3860,11 +3860,11 @@
     },
     {
      "name": "Architecture & Design",
-     "status": "In progress"
+     "status": "Completed"
     },
     {
      "name": "Structural & Technical Design",
-     "status": "Upcoming"
+     "status": "In progress"
     },
     {
      "name": "Quotation & Agreement",
@@ -4133,21 +4133,21 @@
     "items": [
      {
       "name": "Architectural Plan",
-      "status": "Approved by you; KENNIX sign-off in progress",
+      "status": "Approved",
       "files": [
        "Design-A-rev2.pdf"
       ]
      },
      {
       "name": "3D Elevation",
-      "status": "Approved by you; KENNIX sign-off in progress",
+      "status": "Approved",
       "files": [
        "Design-A-elevation.jpg"
       ]
      },
      {
       "name": "Structural & MEP Design",
-      "status": "Upcoming",
+      "status": "In progress",
       "files": []
      },
      {
@@ -4182,8 +4182,10 @@
     },
     {
      "name": "Approved Architectural Drawings",
-     "status": "Not yet available",
-     "files": []
+     "status": "Available",
+     "files": [
+      "Design-A-rev2.pdf"
+     ]
     },
     {
      "name": "Structural & MEP Drawings",
@@ -4229,7 +4231,7 @@
     }
    ],
    "latestUpdate": {
-    "text": "Your project is at: Design approval.",
+    "text": "Your project is at: Structural & MEP design.",
     "date": "2026-11-14T10:30:00.000Z"
    },
    "warranty": null,
@@ -14725,7 +14727,7 @@
    "journeyId": "KX-2025-000452",
    "customerName": "Aman Chopra",
    "projectId": "KX-PR-2025-000452",
-   "createdAt": "2026-11-16T01:29:35.213Z",
+   "createdAt": "2026-11-16T01:28:42.472Z",
    "source": "Portal",
    "requestType": "Service Request",
    "category": "Site Visit",
@@ -14738,9 +14740,9 @@
    "csmOwnerId": "cs-aditi",
    "status": "New",
    "escalationLevel": 0,
-   "targetDate": "2026-11-21",
-   "firstResponseDue": "2026-11-16T17:33:09.621Z",
-   "resolutionDue": "2026-11-21T18:33:09.621Z",
+   "targetDate": "2026-11-22",
+   "firstResponseDue": "2026-11-18T00:28:42.472Z",
+   "resolutionDue": "2026-11-22T01:28:42.472Z",
    "firstResponseAt": null,
    "resolvedAt": null,
    "closedAt": null,
@@ -14757,20 +14759,20 @@
    },
    "responseSla": {
     "label": "Within SLA",
-    "percent": 19
+    "percent": 6
    },
    "events": [
     {
      "kind": "action",
      "text": "Ticket registered (Portal); routed to Project Management.",
      "actor": "Aman Chopra",
-     "at": "2026-11-16T01:29:35.213Z"
+     "at": "2026-11-16T01:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-16T01:29:35.213Z"
+     "at": "2026-11-16T01:28:42.472Z"
     }
    ]
   },
@@ -14779,7 +14781,7 @@
    "journeyId": "KX-2025-000398",
    "customerName": "Gaurav Khanna",
    "projectId": "KX-PR-2025-000398",
-   "createdAt": "2026-11-16T00:29:35.213Z",
+   "createdAt": "2026-11-16T00:28:42.472Z",
    "source": "Phone Call",
    "requestType": "Complaint",
    "category": "Construction Quality",
@@ -14792,10 +14794,10 @@
    "csmOwnerId": "cs-aditi",
    "status": "In Progress",
    "escalationLevel": 1,
-   "targetDate": "2026-11-16",
-   "firstResponseDue": "2026-11-16T00:29:35.213Z",
-   "resolutionDue": "2026-11-16T18:33:09.621Z",
-   "firstResponseAt": "2026-11-16T01:09:35.213Z",
+   "targetDate": "2026-11-18",
+   "firstResponseDue": "2026-11-16T00:28:42.472Z",
+   "resolutionDue": "2026-11-18T00:28:42.472Z",
+   "firstResponseAt": "2026-11-16T01:08:42.472Z",
    "resolvedAt": null,
    "closedAt": null,
    "resolution": "",
@@ -14807,7 +14809,7 @@
    "overdue": false,
    "sla": {
     "label": "Within SLA",
-    "percent": 22
+    "percent": 8
    },
    "responseSla": {
     "label": "SLA breached",
@@ -14818,61 +14820,61 @@
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-16T00:29:35.213Z"
+     "at": "2026-11-16T00:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Ticket registered (Phone Call); routed to Quality Assurance.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-16T00:29:35.213Z"
+     "at": "2026-11-16T00:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our Quality Assurance team.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-16T01:09:35.213Z"
+     "at": "2026-11-16T01:08:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to Quality Assurance (Sahil Grover (Project Manager)).",
      "actor": "Aditi Sharma",
-     "at": "2026-11-16T01:09:35.213Z"
+     "at": "2026-11-16T01:08:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-16T01:49:35.213Z"
+     "at": "2026-11-16T01:48:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to Sahil Grover (Project Manager); working on it.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-16T02:09:35.213Z"
+     "at": "2026-11-16T02:08:42.472Z"
     },
     {
      "kind": "action",
      "text": "Contractor told to stop work near the boundary and secure the scaffolding",
      "actor": "Aditi Sharma",
-     "at": "2026-11-16T02:29:35.213Z"
+     "at": "2026-11-16T02:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Update: contractor told to stop work near the boundary and secure the scaffolding. We will update you on the next steps.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-16T02:29:35.213Z"
+     "at": "2026-11-16T02:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Escalated to Level 1 (CSM Team Leader): no firm date from the team.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-16T03:41:35.213Z"
+     "at": "2026-11-16T03:40:42.472Z"
     },
     {
      "kind": "customer",
      "text": "We have escalated your request to our senior team so that it is resolved quickly.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-16T03:41:35.213Z"
+     "at": "2026-11-16T03:40:42.472Z"
     }
    ]
   },
@@ -14881,7 +14883,7 @@
    "journeyId": "KX-2024-000527",
    "customerName": "Anil Saxena",
    "projectId": "KX-PR-2024-000527",
-   "createdAt": "2026-11-15T22:29:35.213Z",
+   "createdAt": "2026-11-15T22:28:42.472Z",
    "source": "Portal",
    "requestType": "Service Request",
    "category": "Warranty",
@@ -14894,10 +14896,10 @@
    "csmOwnerId": "cs-kabir",
    "status": "Assigned",
    "escalationLevel": 0,
-   "targetDate": "2026-11-17",
-   "firstResponseDue": "2026-11-16T11:33:09.621Z",
-   "resolutionDue": "2026-11-17T18:33:09.621Z",
-   "firstResponseAt": "2026-11-15T23:14:35.213Z",
+   "targetDate": "2026-11-19",
+   "firstResponseDue": "2026-11-16T00:28:42.472Z",
+   "resolutionDue": "2026-11-18T22:28:42.472Z",
+   "firstResponseAt": "2026-11-15T23:13:42.472Z",
    "resolvedAt": null,
    "closedAt": null,
    "resolution": "",
@@ -14909,36 +14911,36 @@
    "overdue": false,
    "sla": {
     "label": "Within SLA",
-    "percent": 14
+    "percent": 8
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 6
+    "percent": 38
    },
    "events": [
     {
      "kind": "action",
      "text": "Ticket registered (Portal); routed to Warranty Support.",
      "actor": "Anil Saxena",
-     "at": "2026-11-15T22:29:35.213Z"
+     "at": "2026-11-15T22:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-15T22:29:35.213Z"
+     "at": "2026-11-15T22:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to Warranty Support (Sahil Grover (Project Manager)).",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T23:14:35.213Z"
+     "at": "2026-11-15T23:13:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our Warranty Support team.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T23:14:35.213Z"
+     "at": "2026-11-15T23:13:42.472Z"
     }
    ]
   },
@@ -14947,7 +14949,7 @@
    "journeyId": "KX-2026-000147",
    "customerName": "Devinder Grewal",
    "projectId": "KX-PR-2026-000147",
-   "createdAt": "2026-11-15T19:29:35.213Z",
+   "createdAt": "2026-11-15T19:28:42.472Z",
    "source": "Direct Visit",
    "requestType": "New Requirement",
    "category": "Customer Requirements",
@@ -14960,10 +14962,10 @@
    "csmOwnerId": "cs-aditi",
    "status": "Assigned",
    "escalationLevel": 0,
-   "targetDate": "2026-11-18",
-   "firstResponseDue": "2026-11-16T13:33:09.621Z",
-   "resolutionDue": "2026-11-18T18:33:09.621Z",
-   "firstResponseAt": "2026-11-15T20:14:35.213Z",
+   "targetDate": "2026-11-19",
+   "firstResponseDue": "2026-11-16T01:11:19.932Z",
+   "resolutionDue": "2026-11-19T06:11:19.932Z",
+   "firstResponseAt": "2026-11-15T20:13:42.472Z",
    "resolvedAt": null,
    "closedAt": null,
    "resolution": "",
@@ -14975,36 +14977,36 @@
    "overdue": false,
    "sla": {
     "label": "Within SLA",
-    "percent": 13
+    "percent": 11
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 4
+    "percent": 13
    },
    "events": [
     {
      "kind": "action",
      "text": "Ticket registered (Direct Visit); routed to Architecture.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-15T19:29:35.213Z"
+     "at": "2026-11-15T19:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-15T19:29:35.213Z"
+     "at": "2026-11-15T19:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to Architecture (Farhan Siddiqui (Architect)).",
      "actor": "Aditi Sharma",
-     "at": "2026-11-15T20:14:35.213Z"
+     "at": "2026-11-15T20:13:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our Architecture team.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-15T20:14:35.213Z"
+     "at": "2026-11-15T20:13:42.472Z"
     }
    ]
   },
@@ -15013,7 +15015,7 @@
    "journeyId": "KX-2025-000386",
    "customerName": "Kiran Bhatt",
    "projectId": "KX-PR-2025-000386",
-   "createdAt": "2026-11-15T15:29:35.213Z",
+   "createdAt": "2026-11-15T15:28:42.472Z",
    "source": "Portal",
    "requestType": "Complaint",
    "category": "Construction Quality",
@@ -15026,10 +15028,10 @@
    "csmOwnerId": "cs-kabir",
    "status": "In Progress",
    "escalationLevel": 0,
-   "targetDate": "2026-11-17",
-   "firstResponseDue": "2026-11-15T17:29:35.213Z",
-   "resolutionDue": "2026-11-17T15:29:35.213Z",
-   "firstResponseAt": "2026-11-15T16:14:35.213Z",
+   "targetDate": "2026-11-18",
+   "firstResponseDue": "2026-11-15T23:11:19.932Z",
+   "resolutionDue": "2026-11-18T06:11:19.932Z",
+   "firstResponseAt": "2026-11-15T16:13:42.472Z",
    "resolvedAt": null,
    "closedAt": null,
    "resolution": "",
@@ -15044,66 +15046,66 @@
    "overdue": false,
    "sla": {
     "label": "Within SLA",
-    "percent": 27
+    "percent": 21
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 38
+    "percent": 10
    },
    "events": [
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-15T15:29:35.213Z"
+     "at": "2026-11-15T15:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Ticket registered (Portal); routed to Quality Assurance.",
      "actor": "Kiran Bhatt",
-     "at": "2026-11-15T15:29:35.213Z"
+     "at": "2026-11-15T15:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our Quality Assurance team.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T16:14:35.213Z"
+     "at": "2026-11-15T16:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to Quality Assurance (Anjali Rao (Quality Engineer)).",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T16:14:35.213Z"
+     "at": "2026-11-15T16:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T16:59:35.213Z"
+     "at": "2026-11-15T16:58:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to Anjali Rao (Quality Engineer); working on it.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T17:22:05.213Z"
+     "at": "2026-11-15T17:21:12.472Z"
     },
     {
      "kind": "customer",
      "text": "Update: site inspection scheduled. We will update you on the next steps.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T17:44:35.213Z"
+     "at": "2026-11-15T17:43:42.472Z"
     },
     {
      "kind": "action",
      "text": "Site inspection scheduled",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T17:44:35.213Z"
+     "at": "2026-11-15T17:43:42.472Z"
     },
     {
      "kind": "action",
      "text": "Awaiting inspection and rectification update",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T18:29:35.213Z"
+     "at": "2026-11-15T18:28:42.472Z"
     }
    ]
   },
@@ -15112,7 +15114,7 @@
    "journeyId": "KX-2026-000196",
    "customerName": "Gurleen Kaur",
    "projectId": "KX-PR-2026-000196",
-   "createdAt": "2026-11-15T08:29:35.213Z",
+   "createdAt": "2026-11-15T08:28:42.472Z",
    "source": "Phone Call",
    "requestType": "Change Request",
    "category": "Architecture & Design",
@@ -15125,10 +15127,10 @@
    "csmOwnerId": "cs-kabir",
    "status": "In Progress",
    "escalationLevel": 0,
-   "targetDate": "2026-11-17",
-   "firstResponseDue": "2026-11-15T13:33:09.621Z",
-   "resolutionDue": "2026-11-17T18:33:09.621Z",
-   "firstResponseAt": "2026-11-15T09:14:35.213Z",
+   "targetDate": "2026-11-19",
+   "firstResponseDue": "2026-11-16T01:11:19.932Z",
+   "resolutionDue": "2026-11-19T06:11:19.932Z",
+   "firstResponseAt": "2026-11-15T09:13:42.472Z",
    "resolvedAt": null,
    "closedAt": null,
    "resolution": "",
@@ -15140,48 +15142,48 @@
    "overdue": false,
    "sla": {
     "label": "Within SLA",
-    "percent": 34
+    "percent": 21
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 15
+    "percent": 4
    },
    "events": [
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-15T08:29:35.213Z"
+     "at": "2026-11-15T08:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Ticket registered (Phone Call); routed to Architecture.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T08:29:35.213Z"
+     "at": "2026-11-15T08:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our Architecture team.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T09:14:35.213Z"
+     "at": "2026-11-15T09:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to Architecture (Nikhil Bose (Architect)).",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T09:14:35.213Z"
+     "at": "2026-11-15T09:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T09:59:35.213Z"
+     "at": "2026-11-15T09:58:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to Nikhil Bose (Architect); working on it.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T10:22:05.213Z"
+     "at": "2026-11-15T10:21:12.472Z"
     }
    ]
   },
@@ -15190,7 +15192,7 @@
    "journeyId": "KX-2025-000409",
    "customerName": "Ritika Jain",
    "projectId": "KX-PR-2025-000409",
-   "createdAt": "2026-11-14T22:29:35.213Z",
+   "createdAt": "2026-11-14T22:28:42.472Z",
    "source": "Email",
    "requestType": "General Enquiry",
    "category": "Payments",
@@ -15203,11 +15205,11 @@
    "csmOwnerId": "cs-kabir",
    "status": "Resolved",
    "escalationLevel": 0,
-   "targetDate": "2026-11-17",
-   "firstResponseDue": "2026-11-15T13:33:09.621Z",
-   "resolutionDue": "2026-11-17T18:33:09.621Z",
-   "firstResponseAt": "2026-11-14T23:14:35.213Z",
-   "resolvedAt": "2026-11-15T13:29:35.213Z",
+   "targetDate": "2026-11-19",
+   "firstResponseDue": "2026-11-15T02:28:42.472Z",
+   "resolutionDue": "2026-11-18T22:28:42.472Z",
+   "firstResponseAt": "2026-11-14T23:13:42.472Z",
+   "resolvedAt": "2026-11-15T13:28:42.472Z",
    "closedAt": null,
    "resolution": "Finance issued the receipt for the waterproofing milestone payment.",
    "attachments": [],
@@ -15218,54 +15220,54 @@
    "overdue": false,
    "sla": {
     "label": "Met SLA",
-    "percent": 22
+    "percent": 16
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 5
+    "percent": 19
    },
    "events": [
     {
      "kind": "action",
      "text": "Ticket registered (Email); routed to Finance.",
      "actor": "Kabir Anand",
-     "at": "2026-11-14T22:29:35.213Z"
+     "at": "2026-11-14T22:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-14T22:29:35.213Z"
+     "at": "2026-11-14T22:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to Finance (Finance & Accounts).",
      "actor": "Kabir Anand",
-     "at": "2026-11-14T23:14:35.213Z"
+     "at": "2026-11-14T23:13:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our Finance team.",
      "actor": "Kabir Anand",
-     "at": "2026-11-14T23:14:35.213Z"
+     "at": "2026-11-14T23:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Kabir Anand",
-     "at": "2026-11-14T23:59:35.213Z"
+     "at": "2026-11-14T23:58:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to Finance & Accounts; working on it.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T00:22:05.213Z"
+     "at": "2026-11-15T00:21:12.472Z"
     },
     {
      "kind": "action",
      "text": "Resolved by Finance: Finance issued the receipt for the waterproofing milestone payment.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T13:29:35.213Z"
+     "at": "2026-11-15T13:28:42.472Z"
     }
    ]
   },
@@ -15274,7 +15276,7 @@
    "journeyId": "KX-2025-000421",
    "customerName": "Vivek Thakur",
    "projectId": "KX-PR-2025-000421",
-   "createdAt": "2026-11-14T12:29:35.213Z",
+   "createdAt": "2026-11-14T12:28:42.472Z",
    "source": "WhatsApp",
    "requestType": "New Requirement",
    "category": "Electrical & Plumbing",
@@ -15287,10 +15289,10 @@
    "csmOwnerId": "cs-aditi",
    "status": "Awaiting Customer",
    "escalationLevel": 0,
-   "targetDate": "2026-11-17",
-   "firstResponseDue": "2026-11-14T16:29:35.213Z",
-   "resolutionDue": "2026-11-17T12:29:35.213Z",
-   "firstResponseAt": "2026-11-14T13:14:35.213Z",
+   "targetDate": "2026-11-18",
+   "firstResponseDue": "2026-11-15T01:11:19.932Z",
+   "resolutionDue": "2026-11-18T06:11:19.932Z",
+   "firstResponseAt": "2026-11-14T13:13:42.472Z",
    "resolvedAt": null,
    "closedAt": null,
    "resolution": "",
@@ -15302,60 +15304,60 @@
    "overdue": false,
    "sla": {
     "label": "Within SLA",
-    "percent": 56
+    "percent": 45
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 19
+    "percent": 6
    },
    "events": [
     {
      "kind": "action",
      "text": "Ticket registered (WhatsApp); routed to MEP.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-14T12:29:35.213Z"
+     "at": "2026-11-14T12:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-14T12:29:35.213Z"
+     "at": "2026-11-14T12:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to MEP (MEP consultant).",
      "actor": "Aditi Sharma",
-     "at": "2026-11-14T13:14:35.213Z"
+     "at": "2026-11-14T13:13:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our MEP team.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-14T13:14:35.213Z"
+     "at": "2026-11-14T13:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-14T13:59:35.213Z"
+     "at": "2026-11-14T13:58:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to MEP consultant; working on it.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-14T14:22:05.213Z"
+     "at": "2026-11-14T14:21:12.472Z"
     },
     {
      "kind": "customer",
      "text": "Please confirm the locations of the four extra points on the first-floor plan we shared on WhatsApp.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-14T14:44:35.213Z"
+     "at": "2026-11-14T14:43:42.472Z"
     },
     {
      "kind": "action",
      "text": "Awaiting Customer. Please confirm the locations of the four extra points on the first-floor plan we shared on WhatsApp.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-14T14:44:35.213Z"
+     "at": "2026-11-14T14:43:42.472Z"
     }
    ]
   },
@@ -15364,7 +15366,7 @@
    "journeyId": "KX-2025-000342",
    "customerName": "Harjit Walia",
    "projectId": "KX-PR-2025-000342",
-   "createdAt": "2026-11-13T21:29:35.213Z",
+   "createdAt": "2026-11-13T21:28:42.472Z",
    "source": "Email",
    "requestType": "General Enquiry",
    "category": "Statutory Approvals",
@@ -15377,10 +15379,10 @@
    "csmOwnerId": "cs-aditi",
    "status": "On Hold",
    "escalationLevel": 0,
-   "targetDate": "2026-11-18",
-   "firstResponseDue": "2026-11-14T17:33:09.621Z",
-   "resolutionDue": "2026-11-18T18:33:09.621Z",
-   "firstResponseAt": "2026-11-13T22:14:35.213Z",
+   "targetDate": "2026-11-20",
+   "firstResponseDue": "2026-11-14T05:28:42.472Z",
+   "resolutionDue": "2026-11-19T21:28:42.472Z",
+   "firstResponseAt": "2026-11-13T22:13:42.472Z",
    "resolvedAt": null,
    "closedAt": null,
    "resolution": "",
@@ -15392,54 +15394,54 @@
    "overdue": false,
    "sla": {
     "label": "Within SLA",
-    "percent": 47
+    "percent": 38
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 4
+    "percent": 9
    },
    "events": [
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-13T21:29:35.213Z"
+     "at": "2026-11-13T21:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Ticket registered (Email); routed to Liaison.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-13T21:29:35.213Z"
+     "at": "2026-11-13T21:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to Liaison (Liaison).",
      "actor": "Aditi Sharma",
-     "at": "2026-11-13T22:14:35.213Z"
+     "at": "2026-11-13T22:13:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our Liaison team.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-13T22:14:35.213Z"
+     "at": "2026-11-13T22:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-13T22:59:35.213Z"
+     "at": "2026-11-13T22:58:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to Liaison; working on it.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-13T23:22:05.213Z"
+     "at": "2026-11-13T23:21:12.472Z"
     },
     {
      "kind": "action",
      "text": "On Hold. Waiting for the authority's inspection date.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-13T23:44:35.213Z"
+     "at": "2026-11-13T23:43:42.472Z"
     }
    ]
   },
@@ -15448,7 +15450,7 @@
    "journeyId": "KX-2025-000355",
    "customerName": "Lata Nair",
    "projectId": "KX-PR-2025-000355",
-   "createdAt": "2026-11-13T06:29:35.213Z",
+   "createdAt": "2026-11-13T06:28:42.472Z",
    "source": "Portal",
    "requestType": "Complaint",
    "category": "Handover",
@@ -15462,15 +15464,15 @@
    "status": "Reopened",
    "escalationLevel": 0,
    "targetDate": "2026-11-16",
-   "firstResponseDue": "2026-11-14T13:33:09.621Z",
-   "resolutionDue": "2026-11-16T18:33:09.621Z",
-   "firstResponseAt": "2026-11-13T07:14:35.213Z",
-   "resolvedAt": "2026-11-14T17:29:35.213Z",
+   "firstResponseDue": "2026-11-14T01:11:19.932Z",
+   "resolutionDue": "2026-11-16T06:11:19.932Z",
+   "firstResponseAt": "2026-11-13T07:13:42.472Z",
+   "resolvedAt": "2026-11-14T17:28:42.472Z",
    "closedAt": null,
    "resolution": "Main door polished by the contractor.",
    "attachments": [],
    "feedback": {
-    "at": "2026-11-15T07:29:35.213Z",
+    "at": "2026-11-15T07:28:42.473Z",
     "label": "Dissatisfied",
     "rating": 2,
     "comment": "The scratch is still visible in daylight.",
@@ -15482,84 +15484,84 @@
    "overdue": false,
    "sla": {
     "label": "Approaching deadline",
-    "percent": 83
+    "percent": 98
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 2
+    "percent": 4
    },
    "events": [
     {
      "kind": "action",
      "text": "Ticket registered (Portal); routed to PM / QA.",
      "actor": "Lata Nair",
-     "at": "2026-11-13T06:29:35.213Z"
+     "at": "2026-11-13T06:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-13T06:29:35.213Z"
+     "at": "2026-11-13T06:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to PM / QA (Sahil Grover (Project Manager)).",
      "actor": "Kabir Anand",
-     "at": "2026-11-13T07:14:35.213Z"
+     "at": "2026-11-13T07:13:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our PM / QA team.",
      "actor": "Kabir Anand",
-     "at": "2026-11-13T07:14:35.213Z"
+     "at": "2026-11-13T07:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Kabir Anand",
-     "at": "2026-11-13T07:59:35.213Z"
+     "at": "2026-11-13T07:58:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to Sahil Grover (Project Manager); working on it.",
      "actor": "Kabir Anand",
-     "at": "2026-11-13T08:22:05.213Z"
+     "at": "2026-11-13T08:21:12.472Z"
     },
     {
      "kind": "action",
      "text": "Resolved by PM / QA: Main door polished by the contractor.",
      "actor": "Kabir Anand",
-     "at": "2026-11-14T17:29:35.213Z"
+     "at": "2026-11-14T17:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Resolution communicated; waiting for the customer's confirmation.",
      "actor": "Kabir Anand",
-     "at": "2026-11-14T18:29:35.213Z"
+     "at": "2026-11-14T18:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Main door polished by the contractor.",
      "actor": "Kabir Anand",
-     "at": "2026-11-14T18:29:35.213Z"
+     "at": "2026-11-14T18:28:42.472Z"
     },
     {
      "kind": "from_customer",
      "text": "Feedback: Dissatisfied; resolved: No. The scratch is still visible in daylight.",
      "actor": "Lata Nair",
-     "at": "2026-11-15T07:29:35.213Z"
+     "at": "2026-11-15T07:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Reopened: the customer says the concern is not resolved",
      "actor": "Lata Nair",
-     "at": "2026-11-15T07:29:35.213Z"
+     "at": "2026-11-15T07:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "We have reopened your request and will review it again.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T07:29:35.213Z"
+     "at": "2026-11-15T07:28:42.472Z"
     }
    ]
   },
@@ -15568,7 +15570,7 @@
    "journeyId": "KX-2025-000437",
    "customerName": "Neelam Arya",
    "projectId": "KX-PR-2025-000437",
-   "createdAt": "2026-11-12T20:29:35.213Z",
+   "createdAt": "2026-11-12T20:28:42.472Z",
    "source": "Phone Call",
    "requestType": "Complaint",
    "category": "Construction Progress",
@@ -15581,10 +15583,10 @@
    "csmOwnerId": "cs-kabir",
    "status": "In Progress",
    "escalationLevel": 2,
-   "targetDate": "2026-11-15",
-   "firstResponseDue": "2026-11-14T11:33:09.621Z",
-   "resolutionDue": "2026-11-15T18:33:09.621Z",
-   "firstResponseAt": "2026-11-12T21:14:35.213Z",
+   "targetDate": "2026-11-14",
+   "firstResponseDue": "2026-11-12T23:11:19.932Z",
+   "resolutionDue": "2026-11-14T06:11:19.932Z",
+   "firstResponseAt": "2026-11-12T21:13:42.472Z",
    "resolvedAt": null,
    "closedAt": null,
    "resolution": "",
@@ -15600,56 +15602,56 @@
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 2
+    "percent": 28
    },
    "events": [
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-12T20:29:35.213Z"
+     "at": "2026-11-12T20:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Ticket registered (Phone Call); routed to Project Management.",
      "actor": "Kabir Anand",
-     "at": "2026-11-12T20:29:35.213Z"
+     "at": "2026-11-12T20:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our Project Management team.",
      "actor": "Kabir Anand",
-     "at": "2026-11-12T21:14:35.213Z"
+     "at": "2026-11-12T21:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to Project Management (Rajat Khurana (Project Manager)).",
      "actor": "Kabir Anand",
-     "at": "2026-11-12T21:14:35.213Z"
+     "at": "2026-11-12T21:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Kabir Anand",
-     "at": "2026-11-12T21:59:35.213Z"
+     "at": "2026-11-12T21:58:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to Rajat Khurana (Project Manager); working on it.",
      "actor": "Kabir Anand",
-     "at": "2026-11-12T22:22:05.213Z"
+     "at": "2026-11-12T22:21:12.472Z"
     },
     {
      "kind": "customer",
      "text": "We have escalated your request to our senior team so that it is resolved quickly.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T12:29:35.213Z"
+     "at": "2026-11-15T12:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Escalated to Level 2 (CSM Manager & Department Head): no firm date from the team.",
      "actor": "Kabir Anand",
-     "at": "2026-11-15T12:29:35.213Z"
+     "at": "2026-11-15T12:28:42.472Z"
     }
    ]
   },
@@ -15658,7 +15660,7 @@
    "journeyId": "KX-2026-000117",
    "customerName": "Mohit Sood",
    "projectId": "KX-PR-2026-000117",
-   "createdAt": "2026-11-12T00:29:35.213Z",
+   "createdAt": "2026-11-12T00:28:42.472Z",
    "source": "Phone Call",
    "requestType": "General Enquiry",
    "category": "Customer Portal",
@@ -15672,15 +15674,15 @@
    "status": "Closed",
    "escalationLevel": 0,
    "targetDate": "2026-11-15",
-   "firstResponseDue": "2026-11-12T13:33:09.621Z",
-   "resolutionDue": "2026-11-15T18:33:09.621Z",
-   "firstResponseAt": "2026-11-12T01:14:35.213Z",
-   "resolvedAt": "2026-11-14T02:29:35.213Z",
-   "closedAt": "2026-11-14T22:29:35.213Z",
+   "firstResponseDue": "2026-11-12T04:28:42.472Z",
+   "resolutionDue": "2026-11-15T00:28:42.472Z",
+   "firstResponseAt": "2026-11-12T01:13:42.472Z",
+   "resolvedAt": "2026-11-14T02:28:42.472Z",
+   "closedAt": "2026-11-14T22:28:42.472Z",
    "resolution": "The registered email had a typo; corrected and the code arrived.",
    "attachments": [],
    "feedback": {
-    "at": "2026-11-14T22:29:35.213Z",
+    "at": "2026-11-14T22:28:42.473Z",
     "label": "Satisfied",
     "rating": 4,
     "comment": "",
@@ -15692,78 +15694,78 @@
    "overdue": false,
    "sla": {
     "label": "Met SLA",
-    "percent": 56
+    "percent": 69
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 6
+    "percent": 19
    },
    "events": [
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-12T00:29:35.213Z"
+     "at": "2026-11-12T00:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Ticket registered (Phone Call); routed to IT Support.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-12T00:29:35.213Z"
+     "at": "2026-11-12T00:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our IT Support team.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-12T01:14:35.213Z"
+     "at": "2026-11-12T01:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to IT Support (IT Support).",
      "actor": "Aditi Sharma",
-     "at": "2026-11-12T01:14:35.213Z"
+     "at": "2026-11-12T01:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-12T01:59:35.213Z"
+     "at": "2026-11-12T01:58:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to IT Support; working on it.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-12T02:22:05.213Z"
+     "at": "2026-11-12T02:21:12.472Z"
     },
     {
      "kind": "action",
      "text": "Resolved by IT Support: The registered email had a typo; corrected and the code arrived.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-14T02:29:35.213Z"
+     "at": "2026-11-14T02:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "The registered email had a typo; corrected and the code arrived.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-14T03:29:35.213Z"
+     "at": "2026-11-14T03:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Resolution communicated; waiting for the customer's confirmation.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-14T03:29:35.213Z"
+     "at": "2026-11-14T03:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Closed: the customer confirmed the resolution.",
      "actor": "Mohit Sood",
-     "at": "2026-11-14T22:29:35.213Z"
+     "at": "2026-11-14T22:28:42.472Z"
     },
     {
      "kind": "from_customer",
      "text": "Feedback: Satisfied; resolved: Yes.",
      "actor": "Mohit Sood",
-     "at": "2026-11-14T22:29:35.213Z"
+     "at": "2026-11-14T22:28:42.472Z"
     }
    ]
   },
@@ -15772,7 +15774,7 @@
    "journeyId": "KX-2025-000371",
    "customerName": "Sanjay Kalra",
    "projectId": "KX-PR-2025-000371",
-   "createdAt": "2026-11-11T04:29:35.213Z",
+   "createdAt": "2026-11-11T04:28:42.472Z",
    "source": "Portal",
    "requestType": "General Enquiry",
    "category": "Handover",
@@ -15786,10 +15788,10 @@
    "status": "Awaiting Confirmation",
    "escalationLevel": 0,
    "targetDate": "2026-11-16",
-   "firstResponseDue": "2026-11-11T17:33:09.621Z",
-   "resolutionDue": "2026-11-16T18:33:09.621Z",
-   "firstResponseAt": "2026-11-11T05:14:35.213Z",
-   "resolvedAt": "2026-11-13T16:29:35.213Z",
+   "firstResponseDue": "2026-11-12T03:28:42.472Z",
+   "resolutionDue": "2026-11-16T04:28:42.472Z",
+   "firstResponseAt": "2026-11-11T05:13:42.472Z",
+   "resolvedAt": "2026-11-13T16:28:42.472Z",
    "closedAt": null,
    "resolution": "The snag list is under rectification; the bathroom leak (SN-002) is fixed and re-inspected.",
    "attachments": [],
@@ -15800,66 +15802,66 @@
    "overdue": false,
    "sla": {
     "label": "Met SLA",
-    "percent": 45
+    "percent": 50
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 6
+    "percent": 3
    },
    "events": [
     {
      "kind": "action",
      "text": "Ticket registered (Portal); routed to PM / QA.",
      "actor": "Sanjay Kalra",
-     "at": "2026-11-11T04:29:35.213Z"
+     "at": "2026-11-11T04:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-11T04:29:35.213Z"
+     "at": "2026-11-11T04:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to PM / QA (Rajat Khurana (Project Manager)).",
      "actor": "Aditi Sharma",
-     "at": "2026-11-11T05:14:35.213Z"
+     "at": "2026-11-11T05:13:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our PM / QA team.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-11T05:14:35.213Z"
+     "at": "2026-11-11T05:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-11T05:59:35.213Z"
+     "at": "2026-11-11T05:58:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to Rajat Khurana (Project Manager); working on it.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-11T06:22:05.213Z"
+     "at": "2026-11-11T06:21:12.472Z"
     },
     {
      "kind": "action",
      "text": "Resolution communicated; waiting for the customer's confirmation.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-12T00:29:35.213Z"
+     "at": "2026-11-12T00:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "The snag list is under rectification; the bathroom leak (SN-002) is fixed and re-inspected.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-12T00:29:35.213Z"
+     "at": "2026-11-12T00:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Resolved by PM / QA: The snag list is under rectification; the bathroom leak (SN-002) is fixed and re-inspected.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-13T16:29:35.213Z"
+     "at": "2026-11-13T16:28:42.472Z"
     }
    ]
   },
@@ -15868,7 +15870,7 @@
    "journeyId": "KX-2026-000139",
    "customerName": "Sunita Rana",
    "projectId": "KX-PR-2026-000139",
-   "createdAt": "2026-11-09T22:29:35.213Z",
+   "createdAt": "2026-11-09T22:28:42.472Z",
    "source": "Phone Call",
    "requestType": "Document Request",
    "category": "Documentation",
@@ -15882,15 +15884,15 @@
    "status": "Closed",
    "escalationLevel": 0,
    "targetDate": "2026-11-15",
-   "firstResponseDue": "2026-11-10T17:33:09.621Z",
-   "resolutionDue": "2026-11-15T18:33:09.621Z",
-   "firstResponseAt": "2026-11-09T23:14:35.213Z",
-   "resolvedAt": "2026-11-13T01:29:35.213Z",
-   "closedAt": "2026-11-14T07:29:35.213Z",
+   "firstResponseDue": "2026-11-11T05:11:19.932Z",
+   "resolutionDue": "2026-11-15T06:11:19.932Z",
+   "firstResponseAt": "2026-11-09T23:13:42.472Z",
+   "resolvedAt": "2026-11-13T01:28:42.472Z",
+   "closedAt": "2026-11-14T07:28:42.472Z",
    "resolution": "Signed tri-party agreement TPA-000139 shared by email and in the portal.",
    "attachments": [],
    "feedback": {
-    "at": "2026-11-14T07:29:35.213Z",
+    "at": "2026-11-14T07:28:42.473Z",
     "label": "Very satisfied",
     "rating": 5,
     "comment": "Quick response, thank you.",
@@ -15902,78 +15904,78 @@
    "overdue": false,
    "sla": {
     "label": "Met SLA",
-    "percent": 54
+    "percent": 59
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 4
+    "percent": 2
    },
    "events": [
     {
      "kind": "action",
      "text": "Ticket registered (Phone Call); routed to Respective department.",
      "actor": "Kabir Anand",
-     "at": "2026-11-09T22:29:35.213Z"
+     "at": "2026-11-09T22:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-09T22:29:35.213Z"
+     "at": "2026-11-09T22:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to Respective department (Legal).",
      "actor": "Kabir Anand",
-     "at": "2026-11-09T23:14:35.213Z"
+     "at": "2026-11-09T23:13:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our Respective department team.",
      "actor": "Kabir Anand",
-     "at": "2026-11-09T23:14:35.213Z"
+     "at": "2026-11-09T23:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Kabir Anand",
-     "at": "2026-11-09T23:59:35.213Z"
+     "at": "2026-11-09T23:58:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to Legal; working on it.",
      "actor": "Kabir Anand",
-     "at": "2026-11-10T00:22:05.213Z"
+     "at": "2026-11-10T00:21:12.472Z"
     },
     {
      "kind": "action",
      "text": "Resolved by Respective department: Signed tri-party agreement TPA-000139 shared by email and in the portal.",
      "actor": "Kabir Anand",
-     "at": "2026-11-13T01:29:35.213Z"
+     "at": "2026-11-13T01:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Resolution communicated; waiting for the customer's confirmation.",
      "actor": "Kabir Anand",
-     "at": "2026-11-13T02:29:35.213Z"
+     "at": "2026-11-13T02:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Signed tri-party agreement TPA-000139 shared by email and in the portal.",
      "actor": "Kabir Anand",
-     "at": "2026-11-13T02:29:35.213Z"
+     "at": "2026-11-13T02:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Closed: the customer confirmed the resolution.",
      "actor": "Sunita Rana",
-     "at": "2026-11-14T07:29:35.213Z"
+     "at": "2026-11-14T07:28:42.472Z"
     },
     {
      "kind": "from_customer",
      "text": "Feedback: Very satisfied; resolved: Yes. Quick response, thank you.",
      "actor": "Sunita Rana",
-     "at": "2026-11-14T07:29:35.213Z"
+     "at": "2026-11-14T07:28:42.472Z"
     }
    ]
   },
@@ -15982,7 +15984,7 @@
    "journeyId": "KX-2024-000388",
    "customerName": "Usha Pillai",
    "projectId": "KX-PR-2024-000388",
-   "createdAt": "2026-11-03T16:29:35.213Z",
+   "createdAt": "2026-11-03T16:28:42.472Z",
    "source": "WhatsApp",
    "requestType": "Appreciation & Feedback",
    "category": "Handover",
@@ -15995,16 +15997,16 @@
    "csmOwnerId": "cs-aditi",
    "status": "Closed",
    "escalationLevel": 0,
-   "targetDate": "2026-11-09",
-   "firstResponseDue": "2026-11-04T15:29:35.213Z",
-   "resolutionDue": "2026-11-09T16:29:35.213Z",
-   "firstResponseAt": "2026-11-03T17:14:35.213Z",
-   "resolvedAt": "2026-11-09T22:29:35.213Z",
-   "closedAt": "2026-11-12T10:29:35.213Z",
+   "targetDate": "2026-11-08",
+   "firstResponseDue": "2026-11-04T05:11:19.932Z",
+   "resolutionDue": "2026-11-08T06:11:19.932Z",
+   "firstResponseAt": "2026-11-03T17:13:42.472Z",
+   "resolvedAt": "2026-11-09T22:28:42.472Z",
+   "closedAt": "2026-11-12T10:28:42.472Z",
    "resolution": "Appreciation shared with the project team.",
    "attachments": [],
    "feedback": {
-    "at": "2026-11-12T10:29:35.213Z",
+    "at": "2026-11-12T10:28:42.473Z",
     "label": "Very satisfied",
     "rating": 5,
     "comment": "Very happy with the house.",
@@ -16020,88 +16022,88 @@
    },
    "responseSla": {
     "label": "Met SLA",
-    "percent": 3
+    "percent": 6
    },
    "events": [
     {
      "kind": "customer",
      "text": "We have received your request. Our team is reviewing it and will keep you updated.",
      "actor": "KENNIX Customer Support",
-     "at": "2026-11-03T16:29:35.213Z"
+     "at": "2026-11-03T16:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Ticket registered (WhatsApp); routed to PM / QA.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-03T16:29:35.213Z"
+     "at": "2026-11-03T16:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Your concern has been assigned to our PM / QA team.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-03T17:14:35.213Z"
+     "at": "2026-11-03T17:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "Assigned to PM / QA (Project Management).",
      "actor": "Aditi Sharma",
-     "at": "2026-11-03T17:14:35.213Z"
+     "at": "2026-11-03T17:13:42.472Z"
     },
     {
      "kind": "action",
      "text": "In Progress.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-03T17:59:35.213Z"
+     "at": "2026-11-03T17:58:42.472Z"
     },
     {
      "kind": "internal",
      "text": "Spoke to Project Management; working on it.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-03T18:22:05.213Z"
+     "at": "2026-11-03T18:21:12.472Z"
     },
     {
      "kind": "action",
      "text": "Resolved by PM / QA: Appreciation shared with the project team.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-09T22:29:35.213Z"
+     "at": "2026-11-09T22:28:42.472Z"
     },
     {
      "kind": "customer",
      "text": "Appreciation shared with the project team.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-09T23:29:35.213Z"
+     "at": "2026-11-09T23:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Resolution communicated; waiting for the customer's confirmation.",
      "actor": "Aditi Sharma",
-     "at": "2026-11-09T23:29:35.213Z"
+     "at": "2026-11-09T23:28:42.472Z"
     },
     {
      "kind": "from_customer",
      "text": "Feedback: Very satisfied; resolved: Yes. Very happy with the house.",
      "actor": "Usha Pillai",
-     "at": "2026-11-12T10:29:35.213Z"
+     "at": "2026-11-12T10:28:42.472Z"
     },
     {
      "kind": "action",
      "text": "Closed: the customer confirmed the resolution.",
      "actor": "Usha Pillai",
-     "at": "2026-11-12T10:29:35.213Z"
+     "at": "2026-11-12T10:28:42.472Z"
     }
    ]
   }
  ],
  "followUps": [
   {
-   "id": "0454e4f1-5808-45fc-bf11-f700810d56a2",
+   "id": "05fafe55-cc56-4421-b281-868a8e99e123",
    "journeyId": "KX-2025-000421",
    "customerName": "Vivek Thakur",
    "ticket": "KEN-TKT-1046",
    "type": "Customer follow-up",
    "contact": "Vivek Thakur",
    "action": "Remind about the locations of the extra points",
-   "dueAt": "2026-11-15T02:29:35.213Z",
+   "dueAt": "2026-11-15T02:28:42.472Z",
    "ownerId": "cs-aditi",
    "remarks": "",
    "status": "Open",
@@ -16109,29 +16111,29 @@
    "outcome": ""
   },
   {
-   "id": "dbc5029d-0632-4004-9402-a0f47cbd7d1f",
+   "id": "2a0a54c4-5216-4ad8-8c43-44ce3a6881f0",
    "journeyId": "KX-2025-000409",
    "customerName": "Ritika Jain",
    "ticket": "KEN-TKT-1044",
    "type": "Department follow-up",
    "contact": "Finance",
    "action": "Obtain pending payment receipt",
-   "dueAt": "2026-11-15T08:29:35.213Z",
+   "dueAt": "2026-11-15T08:28:42.472Z",
    "ownerId": "cs-kabir",
    "remarks": "",
    "status": "Done",
-   "doneAt": "2026-11-15T08:29:35.213Z",
+   "doneAt": "2026-11-15T08:28:42.472Z",
    "outcome": "Receipt received from Finance and shared."
   },
   {
-   "id": "f0a4e38d-2a72-4863-96a7-b4c3eea6a53b",
+   "id": "be76251c-12c5-406b-8a17-c7e14a442b08",
    "journeyId": "KX-2025-000437",
    "customerName": "Neelam Arya",
    "ticket": "KEN-TKT-1042",
    "type": "Department follow-up",
    "contact": "PM Team",
    "action": "Follow up on construction delay",
-   "dueAt": "2026-11-16T02:29:35.213Z",
+   "dueAt": "2026-11-16T02:28:42.472Z",
    "ownerId": "cs-kabir",
    "remarks": "",
    "status": "Open",
@@ -16139,14 +16141,14 @@
    "outcome": ""
   },
   {
-   "id": "ab5dafad-7b93-427d-9144-519bb3912f4d",
+   "id": "4fd3100b-7906-4b36-81df-6ef613a255c4",
    "journeyId": "KX-2026-000190",
    "customerName": "Harpreet Sandhu",
    "ticket": "",
    "type": "Customer follow-up",
    "contact": "Harpreet Sandhu",
    "action": "Welcome call: introduce the process, the portal and the support team",
-   "dueAt": "2026-11-16T03:29:35.213Z",
+   "dueAt": "2026-11-16T03:28:42.472Z",
    "ownerId": "cs-aditi",
    "remarks": "",
    "status": "Open",
@@ -16154,14 +16156,14 @@
    "outcome": ""
   },
   {
-   "id": "53df9a56-c095-40ac-b08f-99d236ce30cb",
+   "id": "cf742571-8ab3-4cd4-9f45-9e71796062bd",
    "journeyId": "KX-2025-000398",
    "customerName": "Gaurav Khanna",
    "ticket": "KEN-TKT-1049",
    "type": "Department follow-up",
    "contact": "PM Team",
    "action": "Confirm the scaffolding is secured and inspected",
-   "dueAt": "2026-11-16T05:29:35.213Z",
+   "dueAt": "2026-11-16T05:28:42.472Z",
    "ownerId": "cs-aditi",
    "remarks": "",
    "status": "Open",
@@ -16169,14 +16171,14 @@
    "outcome": ""
   },
   {
-   "id": "9d5725cc-6182-4f85-b76a-14d933046c01",
+   "id": "0977fbe8-bfd4-42b2-84e3-969829181f4a",
    "journeyId": "KX-2025-000386",
    "customerName": "Kiran Bhatt",
    "ticket": "KEN-TKT-1043",
    "type": "Customer follow-up",
    "contact": "Kiran Bhatt",
    "action": "Communicate quality inspection update",
-   "dueAt": "2026-11-16T09:29:35.213Z",
+   "dueAt": "2026-11-16T09:28:42.472Z",
    "ownerId": "cs-kabir",
    "remarks": "",
    "status": "Open",
@@ -16184,14 +16186,14 @@
    "outcome": ""
   },
   {
-   "id": "94a0ec78-d554-478f-97d3-418859986e52",
+   "id": "8f70b15c-7190-488e-8508-93bef3a74bc5",
    "journeyId": "KX-2026-000196",
    "customerName": "Gurleen Kaur",
    "ticket": "KEN-TKT-1041",
    "type": "Customer follow-up",
    "contact": "Gurleen Kaur",
    "action": "Confirm architectural design approval",
-   "dueAt": "2026-11-17T02:29:35.213Z",
+   "dueAt": "2026-11-17T02:28:42.472Z",
    "ownerId": "cs-kabir",
    "remarks": "",
    "status": "Open",
@@ -16199,14 +16201,14 @@
    "outcome": ""
   },
   {
-   "id": "3ebf8cdc-1904-4923-a273-d6d0fc3aefa3",
+   "id": "644be22d-fce1-4d0c-bbe8-c056d31073d2",
    "journeyId": "KX-2025-000452",
    "customerName": "Aman Chopra",
    "ticket": "KEN-TKT-1045",
    "type": "Customer follow-up",
    "contact": "Aman Chopra",
    "action": "Confirm the site visit slot",
-   "dueAt": "2026-11-17T06:29:35.213Z",
+   "dueAt": "2026-11-17T06:28:42.472Z",
    "ownerId": "cs-aditi",
    "remarks": "",
    "status": "Open",
@@ -16216,355 +16218,355 @@
  ],
  "interactions": [
   {
-   "id": "94b394b9-6396-400c-9ecf-4ebf0903726b",
+   "id": "b187be68-9e87-44f8-a809-6182659ca7ba",
    "journeyId": "KX-2025-000386",
    "customerName": "Kiran Bhatt",
    "ticket": "KEN-TKT-1043",
    "channel": "Phone Call",
    "direction": "Outgoing",
    "summary": "Customer requested an update on the leakage inspection.",
-   "at": "2026-11-16T02:29:35.213Z",
+   "at": "2026-11-16T02:28:42.472Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "c1de747e-55e5-4f79-b136-13967a604c3c",
+   "id": "fd0a4000-6b1a-44fc-89a8-cd1bf5d076b5",
    "journeyId": "KX-2025-000409",
    "customerName": "Ritika Jain",
    "ticket": "KEN-TKT-1044",
    "channel": "Email",
    "direction": "Outgoing",
    "summary": "Payment receipt shared; resolved.",
-   "at": "2026-11-15T04:29:35.213Z",
+   "at": "2026-11-15T04:28:42.472Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "7bd7a4d4-8c3c-47d6-a71c-6ee2cd32bac0",
+   "id": "ff97664f-e0a5-45e0-85cb-ca76db64cd28",
    "journeyId": "KX-2026-000196",
    "customerName": "Gurleen Kaur",
    "ticket": "KEN-TKT-1041",
    "channel": "Customer Portal",
    "direction": "Incoming",
    "summary": "Design clarification requested.",
-   "at": "2026-11-14T22:29:35.213Z",
+   "at": "2026-11-14T22:28:42.472Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "7fce4455-a432-48f9-be9b-253a9a74345c",
+   "id": "32cb16dc-bb2f-4341-8e5f-f5db1653beaa",
    "journeyId": "KX-2025-000437",
    "customerName": "Neelam Arya",
    "ticket": "KEN-TKT-1042",
    "channel": "Phone Call",
    "direction": "Incoming",
    "summary": "Construction progress update: customer asked about the slab delay.",
-   "at": "2026-11-13T04:29:35.213Z",
+   "at": "2026-11-13T04:28:42.472Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "ac00fc5c-283b-4ffd-9967-e216b6d926ca",
+   "id": "6b5a147b-6a1f-4543-9e2d-712f6b1bff0a",
    "journeyId": "KX-2025-000452",
    "customerName": "Aman Chopra",
    "ticket": "",
    "channel": "WhatsApp",
    "direction": "Outgoing",
    "summary": "Site visit confirmation for last week.",
-   "at": "2026-11-11T04:29:35.213Z",
+   "at": "2026-11-11T04:28:42.472Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "5059481c-5e05-4bae-8d91-48335614c737",
+   "id": "be8fba21-f532-429a-ba02-8200d222d976",
    "journeyId": "KX-2026-000131",
    "customerName": "Naveen Kapoor",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-10-20T16:03:09.621Z",
+   "at": "2026-10-17T03:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "799bf2e7-bc14-4ab8-9953-3b7c67caf52b",
+   "id": "a44772bb-845a-441c-a623-07baed3dcb53",
    "journeyId": "KX-2026-000184",
    "customerName": "Tarun Malik",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-10-18T12:03:09.621Z",
+   "at": "2026-10-14T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "2ddd4b4e-d199-4758-8a60-517fd3ed6711",
+   "id": "edab404c-5923-446f-82d7-97043f2d98da",
    "journeyId": "KX-2026-000196",
    "customerName": "Gurleen Kaur",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-10-09T11:03:09.621Z",
+   "at": "2026-10-05T22:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "6efd0771-ebd6-405f-aab3-d593bff727c8",
+   "id": "825bc1a6-127b-4131-9df4-e045f03c443b",
    "journeyId": "KX-2026-000178",
    "customerName": "Simran Dhillon",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-10-05T16:03:09.621Z",
+   "at": "2026-10-02T03:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "af240f41-1ec7-4757-8fcd-aa4557e940d3",
+   "id": "636016db-4ed1-4dc5-80ca-0a328c71bc15",
    "journeyId": "KX-2026-000124",
    "customerName": "Priyanka Goel",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-09-27T12:03:09.621Z",
+   "at": "2026-09-23T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "4489e20d-c1ca-4b29-9fd0-c31de4de9db0",
+   "id": "ef309a32-3f5b-4168-b162-ba53b1999324",
    "journeyId": "KX-2026-000117",
    "customerName": "Mohit Sood",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-09-13T12:03:09.621Z",
+   "at": "2026-09-09T23:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "701ec311-30c6-4ffc-84b3-969c1b883a72",
+   "id": "36d4bdca-ae82-418b-abac-a5d128496592",
    "journeyId": "KX-2026-000171",
    "customerName": "Ankit Mittal",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-09-10T12:03:09.621Z",
+   "at": "2026-09-06T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "3708716c-b882-4be1-a945-874ec80ac0d7",
+   "id": "8e0a792c-5172-4451-84a1-857fa6b06d72",
    "journeyId": "KX-2026-000109",
    "customerName": "Jaspreet Bhullar",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-08-30T12:03:09.621Z",
+   "at": "2026-08-26T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "b5f348ad-1ab1-47a4-9bb0-33a4b8b26acf",
+   "id": "eceb9ca2-8636-407c-a409-bc3bf913fb8a",
    "journeyId": "KX-2026-000165",
    "customerName": "Meenakshi Iyer",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-08-26T12:03:09.621Z",
+   "at": "2026-08-22T23:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "1b320379-24dc-492f-bf0c-24058c28eca7",
+   "id": "8c1b94b9-44e3-492d-aef2-87463a06818b",
    "journeyId": "KX-2026-000161",
    "customerName": "Arvind Saini",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-08-17T12:03:09.621Z",
+   "at": "2026-08-13T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "ddfc9b42-585a-4f99-967b-643369fdf21c",
+   "id": "1e12195a-ef06-4e86-a24a-9edd557ab15f",
    "journeyId": "KX-2025-000452",
    "customerName": "Aman Chopra",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-08-09T12:03:09.621Z",
+   "at": "2026-08-05T23:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "8ee1790e-8e8d-4a11-90bf-e55bb7f929b3",
+   "id": "698b1bf5-2b65-4d8d-9e9a-f03b7d9a2449",
    "journeyId": "KX-2026-000158",
    "customerName": "Rohit Bhalla",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-08-05T12:03:09.621Z",
+   "at": "2026-08-01T23:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "e18a01fb-991c-4179-9396-e240a52267d5",
+   "id": "82736844-91ff-449d-935a-1c8d09abb121",
    "journeyId": "KX-2026-000152",
    "customerName": "Kavita Chawla",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-07-21T12:03:09.621Z",
+   "at": "2026-07-17T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "7d97dd4a-77b7-438c-9829-fc9a6593e302",
+   "id": "5148db0f-5612-4898-a5c6-d0003dc9c665",
    "journeyId": "KX-2026-000147",
    "customerName": "Devinder Grewal",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-07-05T12:03:09.621Z",
+   "at": "2026-07-01T23:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "81b2c30c-7d7d-4afe-99a1-f11aa8113b6d",
+   "id": "ff1411b0-3cf4-4d33-b407-edd1ed9b3f42",
    "journeyId": "KX-2026-000139",
    "customerName": "Sunita Rana",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-06-16T12:03:09.621Z",
+   "at": "2026-06-12T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "364241e3-cb68-4af7-b422-c5284d34d116",
+   "id": "158a3ca5-9583-457a-9016-e693a49e45c1",
    "journeyId": "KX-2025-000437",
    "customerName": "Neelam Arya",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-04-19T12:03:09.621Z",
+   "at": "2026-04-15T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "1965a759-f9a1-4304-9fdf-e76a918a396f",
+   "id": "4ab5e798-d7eb-4d62-b9bf-035bfbe2d5ec",
    "journeyId": "KX-2025-000421",
    "customerName": "Vivek Thakur",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2026-01-25T12:03:09.621Z",
+   "at": "2026-01-21T23:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "96685bb1-ea59-445c-976c-acf2141d184e",
+   "id": "21685bcf-8d86-46e1-bc56-be8b195d4fcc",
    "journeyId": "KX-2025-000409",
    "customerName": "Ritika Jain",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2025-12-28T12:03:09.621Z",
+   "at": "2025-12-24T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "6a36fb2d-a06a-4a25-8130-1a9eb7ac2319",
+   "id": "440f0746-aefb-4477-a7b2-18665b15d4a0",
    "journeyId": "KX-2025-000398",
    "customerName": "Gaurav Khanna",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2025-09-28T12:03:09.621Z",
+   "at": "2025-09-24T23:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "6081d410-edcb-4c30-ab68-aafb676004aa",
+   "id": "6a0a20f8-502f-4726-ada8-f2f333d03f81",
    "journeyId": "KX-2025-000386",
    "customerName": "Kiran Bhatt",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2025-08-17T12:03:09.621Z",
+   "at": "2025-08-13T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "deb7a452-45ad-450d-90b3-e48d91f359b5",
+   "id": "4ba44f05-4af7-42c4-8223-473ba7d43666",
    "journeyId": "KX-2025-000371",
    "customerName": "Sanjay Kalra",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2025-07-20T12:03:09.621Z",
+   "at": "2025-07-16T23:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "951cda34-34fa-4152-9bc9-ef5aebb28628",
+   "id": "f3f0da01-6a9f-4a43-a214-0258d8116030",
    "journeyId": "KX-2025-000355",
    "customerName": "Lata Nair",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2025-06-16T12:03:09.621Z",
+   "at": "2025-06-12T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "a5e79468-aac0-43b1-9b72-8239872e86eb",
+   "id": "91042df6-8c75-45d9-a5c5-3854eb01d09d",
    "journeyId": "KX-2025-000342",
    "customerName": "Harjit Walia",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2025-05-18T12:03:09.621Z",
+   "at": "2025-05-14T23:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "a36a8783-ad50-4fb7-a200-61ec2c2620fe",
+   "id": "60586bbf-f41f-41e2-86af-ec5786b106aa",
    "journeyId": "KX-2025-000328",
    "customerName": "Deepa Krishnan",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2025-04-20T12:03:09.621Z",
+   "at": "2025-04-16T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "f0475ebc-e7d9-4531-aecc-622e4c3a9104",
+   "id": "4d1e71c3-0018-496c-b60f-31fb1fc64738",
    "journeyId": "KX-2025-000314",
    "customerName": "Rohan Kapur",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2025-03-17T12:03:09.621Z",
+   "at": "2025-03-13T23:41:19.932Z",
    "by": "Aditi Sharma"
   },
   {
-   "id": "9d736654-d63c-487b-8cf5-d44d841f7ce9",
+   "id": "fb0960dc-a9c1-4215-8aae-95b67a86c581",
    "journeyId": "KX-2024-000527",
    "customerName": "Anil Saxena",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2024-11-17T12:03:09.621Z",
+   "at": "2024-11-13T23:41:19.932Z",
    "by": "Kabir Anand"
   },
   {
-   "id": "a726b406-17c2-4aeb-a9c3-1bc5f3a481ab",
+   "id": "448de111-fdbf-49d4-b630-d451b6a11a18",
    "journeyId": "KX-2024-000388",
    "customerName": "Usha Pillai",
    "ticket": "",
    "channel": "Welcome Call",
    "direction": "Outgoing",
    "summary": "Introduced the process, the customer portal and the support team.",
-   "at": "2024-08-18T12:03:09.621Z",
+   "at": "2024-08-14T23:41:19.932Z",
    "by": "Aditi Sharma"
   }
  ]
