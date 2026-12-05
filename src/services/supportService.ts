@@ -112,6 +112,11 @@ export class LocalSupportService {
 
   // --- Session --------------------------------------------------------------------------------
 
+  /** The preview keeps file names only; the live site opens them (CRM corrections, item 10). */
+  async fileLink(_fileId: string): Promise<string> {
+    throw new SupportError('The preview keeps file names only; files open on the live site')
+  }
+
   async getState(): Promise<SupportState> {
     const state = this.read()
     const at = now()

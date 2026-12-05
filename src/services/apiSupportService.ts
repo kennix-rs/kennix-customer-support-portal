@@ -66,6 +66,11 @@ const ticket = (number: string, action: string) => `/support/tickets/${encodeURI
 const customer = (journeyId: string, action = '') => `/support/customers/${encodeURIComponent(journeyId)}/${action}`
 
 export class ApiSupportService {
+  /** A link that opens one of the customer's project files for five minutes (CRM corrections, item 10). */
+  async fileLink(fileId: string): Promise<string> {
+    return (await request<{ url: string }>('GET', `/files/${encodeURIComponent(fileId)}/link/`)).url
+  }
+
   async getState(): Promise<SupportState> {
     const body = await request<SupportState & { users: User[] }>('GET', '/support/state/')
     return { customers: body.customers, tickets: body.tickets, followUps: body.followUps, interactions: body.interactions }

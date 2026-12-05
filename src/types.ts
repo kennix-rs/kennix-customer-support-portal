@@ -112,7 +112,9 @@ export interface Interaction {
   by: string
 }
 
-export interface StageRow { name: string; status: string; percent: number; expectedCompletion: string; photos: string[]; update: { text: string; date: string } | null; quality: string }
+/** A file of the customer's project; one with an id opens through a five-minute link (CRM corrections, item 10). */
+export interface FileRef { name: string; id: string }
+export interface StageRow { name: string; status: string; percent: number; expectedCompletion: string; photos: FileRef[]; update: { text: string; date: string } | null; quality: string }
 export interface MilestoneRow { name: string; percent: number; amount: number; status: 'Paid' | 'Due' | 'Upcoming'; paidAt: string }
 export interface PendingApproval { id: string; title: string; description: string; since: string }
 
@@ -140,7 +142,7 @@ export interface ProjectView {
   quality: {
     summary: { inspections: number; cleared: number; underReview: number }
     categories: { name: string; status: string }[]
-    inspections: { stage: string; date: string; status: string; summary: string; photos: string[]; report: string }[]
+    inspections: { stage: string; date: string; status: string; summary: string; photos: FileRef[]; report: FileRef[] }[]
     latestUpdate: string
     status: string
   }
@@ -148,8 +150,8 @@ export interface ProjectView {
     totalValue: number; additionalCost: number; paid: number; frozen: number; constructionPaid: number; outstanding: number
     schedule: MilestoneRow[]; nextMilestone: MilestoneRow | null; history: { date: string; description: string; amount: number; reference: string }[]
   }
-  designs: { items: { name: string; status: string; files: string[] }[]; options: { name: string; area: string; chosen: boolean }[]; pendingApprovals: PendingApproval[]; approvedChanges: { id: string; description: string; cost: number; approvedOn: string }[]; elevation: string }
-  documents: { name: string; status: string; files: string[] }[]
+  designs: { items: { name: string; status: string; files: FileRef[] }[]; options: { name: string; area: string; chosen: boolean }[]; pendingApprovals: PendingApproval[]; approvedChanges: { id: string; description: string; cost: number; approvedOn: string }[]; elevation: string }
+  documents: { name: string; status: string; files: FileRef[] }[]
   latestUpdate: { text: string; date: string } | null
   warranty: { startsOn: string; endsOn: string } | null
   closed: boolean
