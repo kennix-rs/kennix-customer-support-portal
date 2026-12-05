@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { useData } from '../contexts/DataContext'
 import { cn, downloadCsv, formatDate, formatINR } from '../lib/utils'
 import type { ProjectView, SlaState, Ticket, TicketStatus } from '../types'
+import { FileLinks } from './files'
 import { Badge, EmptyState, Progress } from './ui'
 
 const STATUS_TONE: Record<TicketStatus, string> = {
@@ -85,8 +86,8 @@ export function ProjectPanels({ project }: { project: ProjectView }) {
     </section>
     <section className="card"><div className="section-title"><div><h2>Designs &amp; approved documents</h2><p>{project.designs.pendingApprovals.length} approvals waiting for the customer</p></div></div>
       <table className="mini-table"><tbody>
-        {project.designs.items.map(item => <tr key={item.name}><td>{item.name}</td><td className="text-right"><StatusPill status={item.status}/></td></tr>)}
-        {project.documents.map(doc => <tr key={doc.name}><td>{doc.name}{doc.files.length > 0 && <span className="block text-[10px] text-slate-500">{doc.files.join(', ')}</span>}</td><td className="text-right"><StatusPill status={doc.status}/></td></tr>)}
+        {project.designs.items.map(item => <tr key={item.name}><td>{item.name}<FileLinks files={item.files} className="mt-0.5 text-[11px]"/></td><td className="text-right"><StatusPill status={item.status}/></td></tr>)}
+        {project.documents.map(doc => <tr key={doc.name}><td>{doc.name}<FileLinks files={doc.files} className="mt-0.5 text-[11px]"/></td><td className="text-right"><StatusPill status={doc.status}/></td></tr>)}
       </tbody></table>
     </section>
   </div>
