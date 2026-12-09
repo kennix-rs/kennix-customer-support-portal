@@ -7,7 +7,7 @@ import { Badge, Card, EmptyState, Field } from '../components/ui'
 import { useAuth } from '../contexts/AuthContext'
 import { useData } from '../contexts/DataContext'
 import { CATALOG } from '../lib/catalog'
-import { canManage, formatDate, formatINR, fromLocalInput } from '../lib/utils'
+import { canManage, formatDate, fromLocalInput } from '../lib/utils'
 import { supportService } from '../services/supportService'
 import type { CustomerDetail } from '../types'
 
@@ -43,7 +43,7 @@ export function CustomerPage() {
         <h1 className="mt-3 text-2xl font-bold">{detail.name}</h1>
         <p className="mt-1 text-sm text-slate-200">{detail.location} · {detail.mobile} · {detail.email}</p>
         {project && <dl className="mt-5 grid gap-3 text-sm sm:grid-cols-3 lg:grid-cols-6">
-          {[['Current stage', project.currentStage], ['Completion', `${project.progress}%`], ['Project Manager', project.contact?.role === 'Project Manager' ? project.contact.name : 'Not yet allocated'], ['Expected handover', project.expectedCompletion ? formatDate(project.expectedCompletion, false) : 'To be scheduled'], ['Total project value', formatINR(project.payments.totalValue)], ['Amount paid', formatINR(project.payments.paid)]].map(([label, value]) => <div key={label}><dt className="text-[10px] uppercase tracking-wide text-slate-300">{label}</dt><dd className="mt-0.5 font-semibold">{value}</dd></div>)}
+          {[['Current stage', project.currentStage], ['Completion', `${project.progress}%`], ['Project Manager', project.contact?.role === 'Project Manager' ? project.contact.name : 'Not yet allocated'], ['Expected handover', project.expectedCompletion ? formatDate(project.expectedCompletion, false) : 'To be scheduled'], ['Payments', `${project.payments.paidPercent}% paid`], ['Next payment', project.payments.nextMilestone ? `${project.payments.nextMilestone.percent}% · ${project.payments.nextMilestone.status}` : 'Fully paid']].map(([label, value]) => <div key={label}><dt className="text-[10px] uppercase tracking-wide text-slate-300">{label}</dt><dd className="mt-0.5 font-semibold">{value}</dd></div>)}
         </dl>}
       </div>
       <div className="flex flex-wrap gap-2 p-4">

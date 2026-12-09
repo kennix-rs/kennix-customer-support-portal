@@ -1,8 +1,8 @@
 import { Download, Paperclip } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useData } from '../contexts/DataContext'
-import { cn, downloadCsv, formatDate, formatINR } from '../lib/utils'
-import type { ProjectView, SlaState, Ticket, TicketStatus } from '../types'
+import { cn, downloadCsv, formatDate } from '../lib/utils'
+import type { MilestoneRow, ProjectView, SlaState, Ticket, TicketStatus } from '../types'
 import { FileLinks } from './files'
 import { Badge, EmptyState, Progress } from './ui'
 
@@ -61,7 +61,7 @@ export function TicketsTable({ tickets, exportName }: { tickets: Ticket[]; expor
 const STATUS_CLASS: Record<string, string> = {
   Completed: 'green', Verified: 'green', Approved: 'green', Available: 'green', Paid: 'green', 'Technical design completed': 'green',
   'In progress': 'teal', 'Under Inspection': 'amber', Due: 'amber', 'Awaiting your approval': 'amber',
-  'Rectification in Progress': 'red', Upcoming: 'slate', 'Not yet available': 'slate',
+  'Rectification in Progress': 'red', Overdue: 'red', Upcoming: 'slate', 'Not yet available': 'slate',
 }
 export function StatusPill({ status }: { status: string }) { return <Badge tone={STATUS_CLASS[status] ?? 'blue'}>{status}</Badge> }
 
@@ -73,13 +73,15 @@ export function ProjectPanels({ project }: { project: ProjectView }) {
       <div className="px-5 py-3"><Progress value={project.progress}/></div>
       <table className="mini-table"><tbody>{project.stages.map(stage => <tr key={stage.name}><td>{stage.name}</td><td className="text-right"><StatusPill status={stage.status}/></td></tr>)}</tbody></table>
     </section>
-    <section className="card"><div className="section-title"><div><h2>Payments</h2><p>Read-only: Finance updates these</p></div></div>
-      <dl className="grid grid-cols-2 gap-3 p-5 text-xs">
-        <div><dt className="text-slate-500">Total project value</dt><dd className="font-bold">{formatINR(money.totalValue)}</dd></div>
-        <div><dt className="text-slate-500">Amount paid</dt><dd className="font-bold">{formatINR(money.paid)}</dd></div>
-        <div><dt className="text-slate-500">Outstanding</dt><dd className="font-bold">{formatINR(money.outstanding)}</dd></div>
-        <div><dt className="text-slate-500">Next milestone</dt><dd className="font-bold">{money.nextMilestone ? `${money.nextMilestone.name} · ${formatINR(money.nextMilestone.amount)} (${money.nextMilestone.status})` : '—'}</dd></div>
+    <section className="card"><div className="section-title"><div><h2>Payments</h2><p>Read-only: Finance collects and confirms them. Amounts are with Finance; refer payment questions there.</p></div></div>
+      <dl className="grid grid-cols-2 gap-3 px-5 pt-5 text-xs">
+        <div><dt className="text-slate-500">Paid so far</dt><dd className="font-bold">{money.paidPercent}% of the contract</dd></div>
+        <div><dt className="text-slate-500">Next payment</dt><dd className="font-bold">{money.nextMilestone ? <>{money.nextMilestone.name} · {money.nextMilestone.status}{paymentDate(money.nextMilestone)}</> : 'None: fully paid'}</dd></div>
       </dl>
+      <table className="mini-table mt-3"><tbody>{money.schedule.map(row => <tr key={row.key}>
+        <td>{row.name}<span className="block text-[10px] text-slate-500">{row.status === 'Paid' ? `Paid ${formatDate(row.paidAt, false)}` : row.trigger}{row.status !== 'Paid' ? paymentDate(row) : ''}</span></td>
+        <td className="text-right"><StatusPill status={row.status}/>{row.reminder && <span className="block text-[10px] text-amber-700">Reminders going out</span>}</td>
+      </tr>)}</tbody></table>
     </section>
     <section className="card"><div className="section-title"><div><h2>Quality</h2><p>{project.quality.summary.inspections} inspections · {project.quality.summary.cleared} cleared · {project.quality.summary.underReview} under review</p></div></div>
       <table className="mini-table"><tbody>{project.quality.categories.map(item => <tr key={item.name}><td>{item.name}</td><td className="text-right"><StatusPill status={item.status}/></td></tr>)}</tbody></table>
@@ -91,4 +93,11 @@ export function ProjectPanels({ project }: { project: ProjectView }) {
       </tbody></table>
     </section>
   </div>
+}
+
+/** A payment's date for the CSM: the due date Finance set, or the planned date of an upcoming milestone. */
+function paymentDate(row: MilestoneRow) {
+  if (row.dueOn) return ` · ${row.status === 'Overdue' ? 'was due' : 'due'} ${formatDate(row.dueOn, false)}`
+  if (row.tentativeOn) return ` · around ${formatDate(row.tentativeOn, false)}`
+  return ''
 }

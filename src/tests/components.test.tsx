@@ -55,6 +55,10 @@ describe('Customer Support portal', () => {
     expect(screen.getByText('Customer profile')).toBeInTheDocument()
     expect(screen.getByText('Project (read-only)')).toBeInTheDocument()
     await waitFor(() => expect(screen.getByText('KEN-TKT-1043 — Water leakage complaint')).toBeInTheDocument())
+    // Payments as shares and statuses only: amounts are with Finance (CRM corrections 2).
+    expect(screen.getAllByText('95% paid').length).toBeGreaterThan(0)
+    expect(screen.getByText('95% of the contract')).toBeInTheDocument()
+    expect(document.body.textContent).not.toMatch(/₹/)
   })
 
   it('shows a ticket another executive owns as read-only', async () => {

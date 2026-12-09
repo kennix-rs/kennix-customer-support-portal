@@ -115,7 +115,14 @@ export interface Interaction {
 /** A file of the customer's project; one with an id opens through a five-minute link (CRM corrections, item 10). */
 export interface FileRef { name: string; id: string }
 export interface StageRow { name: string; status: string; percent: number; expectedCompletion: string; photos: FileRef[]; update: { text: string; date: string } | null; quality: string }
-export interface MilestoneRow { name: string; percent: number; amount: number; status: 'Paid' | 'Due' | 'Upcoming'; paidAt: string }
+/** One payment in the customer's schedule as the CSM sees it: the share and Finance's status, never an amount (CRM corrections 2). */
+export interface MilestoneRow {
+  key: string; name: string; percent: number; status: 'Paid' | 'Due' | 'Overdue' | 'Upcoming'; paidAt: string
+  /** The date Finance set for a due payment, and the planned date of an upcoming milestone. */
+  dueOn: string; tentativeOn: string; trigger: string
+  /** Within five days of its due date: the customer and Finance are being reminded. */
+  reminder: boolean
+}
 export interface PendingApproval { id: string; title: string; description: string; since: string }
 
 /** What the customer sees of the project (read-only for the CSM: progress, designs, quality, payments, documents). */
@@ -147,8 +154,8 @@ export interface ProjectView {
     status: string
   }
   payments: {
-    totalValue: number; additionalCost: number; paid: number; frozen: number; constructionPaid: number; outstanding: number
-    schedule: MilestoneRow[]; nextMilestone: MilestoneRow | null; history: { date: string; description: string; amount: number; reference: string }[]
+    /** Amounts are only for Finance, the customer and the super admin: the CSM gets shares and statuses. */
+    schedule: MilestoneRow[]; nextMilestone: MilestoneRow | null; paidPercent: number
   }
   designs: { items: { name: string; status: string; files: FileRef[] }[]; options: { name: string; area: string; chosen: boolean }[]; pendingApprovals: PendingApproval[]; approvedChanges: { id: string; description: string; cost: number; approvedOn: string }[]; elevation: string }
   documents: { name: string; status: string; files: FileRef[] }[]
