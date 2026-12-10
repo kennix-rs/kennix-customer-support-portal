@@ -16,10 +16,12 @@ function renderAt(path: string, userId?: string) {
 beforeEach(() => localStorage.clear())
 
 describe('Customer Support portal', () => {
-  it('shows the sign-in page with the CSM preview accounts', () => {
+  it('shows an empty sign-in form with no preview accounts', () => {
     renderAt('/login')
     expect(screen.getByText('Welcome back')).toBeInTheDocument()
-    for (const name of ['Aditi Sharma', 'Kabir Anand', 'Pallavi Dutta', 'Sneha Agarwal']) expect(screen.getByText(name)).toBeInTheDocument()
+    for (const name of ['Aditi Sharma', 'Kabir Anand', 'Pallavi Dutta', 'Sneha Agarwal']) expect(screen.queryByText(name)).not.toBeInTheDocument()
+    expect(screen.queryByText(/Preview accounts|Preview@123/)).not.toBeInTheDocument()
+    expect(screen.getByLabelText(/Work email/)).toHaveValue('')
   })
 
   it('shows the dashboard summary and the eight menu options', async () => {
