@@ -45,7 +45,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   const link = ({ isActive }: { isActive: boolean }) => (isActive ? 'active' : '')
   const count = (value: number, tone: string) => value > 0 && <span className={`ml-auto rounded-full px-1.5 text-[10px] font-bold text-white ${tone}`}>{value}</span>
   const nav = <>
-    <div className="brand"><div className="brand-mark"><img src="/kennix-mark.png" alt=""/></div><div><strong>KENNIX</strong><span>Customer Support Management</span></div></div>
+    <div className="brand brand-logo"><img src="/kennix-wordmark.png" alt="KENNIX" className="brand-wordmark"/><span>Customer Support Management</span></div>
     <Link to="/tickets/new" onClick={() => setMobileOpen(false)} className="btn btn-gold mt-4 w-full"><Plus size={16}/> Create New Ticket</Link>
     <nav className="side-nav" aria-label="Primary navigation">
       {primaryNav.map(item => <NavLink key={item.to} to={item.to} end={item.to === '/tickets'} onClick={() => setMobileOpen(false)} className={link}>
